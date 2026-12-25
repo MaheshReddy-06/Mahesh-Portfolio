@@ -1,8 +1,5 @@
 
-/* =========================
-   GLOBAL STYLES
-========================= */
-
+/* GLOBAL STYLES */
 :root {
     --bg-main: #1C1C1C;
     --bg-section: #252525;
@@ -43,9 +40,7 @@ img {
 }
 
 
-/* =========================
-   NAVIGATION
-========================= */
+/* NAVIGATION */
 
 .navbar {
     width: 100%;
@@ -87,9 +82,7 @@ img {
 }
 
 
-/* =========================
-   HERO SECTION
-========================= */
+/* HERO SECTION */
 
 .hero {
     min-height: 570px;
@@ -189,9 +182,7 @@ img {
 }
 
 
-/* =========================
-   TECH STACK
-========================= */
+/* TECH STACK */
 
 .tech-section {
     padding: 55px 10%;
@@ -230,9 +221,7 @@ img {
 }
 
 
-/* =========================
-   FEATURED PROJECTS
-========================= */
+/* FEATURED PROJECTS */
 
 .featured-projects {
     padding: 90px 10%;
@@ -343,9 +332,7 @@ img {
 }
 
 
-/* =========================
-   ABOUT SECTION
-========================= */
+/* ABOUT SECTION */
 
 .about-section {
     padding: 85px 10%;
@@ -368,9 +355,7 @@ img {
 }
 
 
-/* =========================
-   CONTACT SECTION
-========================= */
+/* CONTACT SECTION */
 
 .contact-section {
     padding: 85px 10%;
@@ -389,32 +374,73 @@ img {
     font-size: 15px;
 }
 
+/* Contact Links */
+
 .contact-links {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
-    margin-top: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
 }
 
-.contact-links a {
-    color: var(--accent);
+.contact-links .contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    background-color: var(--bg-card);
     border: 1px solid var(--border);
-    padding: 10px 22px;
-    border-radius: 5px;
+    border-radius: 7px;
+
+    color: var(--text-primary);
     font-size: 14px;
+    font-weight: 600;
+
     transition: all 0.3s ease;
 }
 
-.contact-links a:hover {
-    background-color: var(--accent);
-    color: #171717;
-    border-color: var(--accent);
+.contact-link svg {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+/* Original Brand Colors */
+
+.github-link svg {
+    color: #FFFFFF;
+}
+
+.linkedin-link svg {
+    color: #0A66C2;
+}
+
+/* Hover Effects */
+
+.contact-links .contact-link:hover {
+    transform: translateY(-4px);
+    background-color: #383838;
+}
+
+.contact-links .email-link:hover {
+    border-color: #EA4335;
+}
+
+.contact-links .github-link:hover {
+    border-color: #FFFFFF;
+}
+
+.contact-links .linkedin-link:hover {
+    border-color: #0A66C2;
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 .footer {
     padding: 25px 10%;
@@ -437,36 +463,8 @@ img {
 }
 
 
-/* =========================
-   TABLET RESPONSIVE
-========================= */
 
-@media screen and (max-width: 900px) {
-
-    .hero {
-        padding: 70px 7%;
-        gap: 35px;
-    }
-
-    .hero-right img {
-        width: 250px;
-        height: 250px;
-    }
-
-    .featured-projects {
-        padding: 75px 7%;
-    }
-
-    .featured-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-
-/* =========================
-   MOBILE RESPONSIVE
-========================= */
+/* MOBILE RESPONSIVE */
 
 @media screen and (max-width: 600px) {
 
